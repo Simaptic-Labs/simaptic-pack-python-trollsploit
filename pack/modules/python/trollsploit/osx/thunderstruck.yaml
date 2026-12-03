@@ -21,11 +21,7 @@ language: python
 min_language_version: '2.6'
 comments:
   - ''
-options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
+options: []
 script: |-
   import subprocess
 

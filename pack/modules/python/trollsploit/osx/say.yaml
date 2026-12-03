@@ -33,10 +33,6 @@ language: python
 min_language_version: '2.6'
 comments: []
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Text
     description: The text to speak.
     required: true
