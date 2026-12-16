@@ -1,4 +1,4 @@
-# empire-pack-python-trollsploit
+# simaptic-pack-python-trollsploit
 
 Python trollsploit modules
 
